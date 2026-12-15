@@ -1,4 +1,4 @@
-# 26W-402.407-GISInt-tutorial
+# 26W-402.407-GISInt-tutorial: Nominatim API
 Digital Geographies / webGIS video tutorial about Geocoding with Nominatim
 
 The base of this tutorial is the code snippet with the PokeAPI.

@@ -1,10 +1,11 @@
 # 26W-402.407-GISInt-tutorial: Nominatim API
 Digital Geographies / webGIS video tutorial about Geocoding with Nominatim
 
-The base of this tutorial is the code snippet with the PokeAPI.
+The base of this tutorial is the code snippet with the PokeAPI from [our course](https://github.com/thibaud-c/Graz_402.407/tree/main/code_snippets/12_pokemon_api).
 
 From there I changed the API to Nominatim for QSM geocoding of adresses and added a second button to do a reverse lookup.
 
 You can either get the coordinates and Json of a adress or get the adress of a set of coorinates by pasting or typing them in the according fields.
+All  you need to to is opening the index.html with liveserver as always do.
 
-(See also the videotutorial that was need for further information)
+(For further info also see the [videotutorial]() that i created for the assignment)

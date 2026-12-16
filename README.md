@@ -6,6 +6,6 @@ The base of this tutorial is the code snippet with the PokeAPI from [our course]
 From there I changed the API to Nominatim for QSM geocoding of adresses and added a second button to do a reverse lookup.
 
 You can either get the coordinates and Json of a adress or get the adress of a set of coorinates by pasting or typing them in the according fields.
-All  you need to to is opening the index.html with liveserver as always do.
+All  you need to to is opening the index.html with liveserver as we always do.
 
 (For further info also see the [videotutorial]() that i created for the assignment)

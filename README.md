@@ -8,4 +8,4 @@ From there I changed the API to Nominatim for OSM geocoding of adresses and adde
 You can either get the coordinates and Json of a adress or get the adress of a set of coorinates by pasting or typing them in the according fields.
 All  you need to to is opening the index.html with liveserver as we always do.
 
-(For further info also see the [videotutorial]() that i created for the assignment.)
+(For further info also see the [videotutorial](https://moodle.uni-graz.at/mod/forum/discuss.php?d=370332#p674795) that i created for the assignment.)
